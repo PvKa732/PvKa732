@@ -6,7 +6,7 @@
 # ✨ SOBRE MIM
 Opa! Eu me chamo Carlos Eduardo, atualmente com 14 anos, eu estou cursando Python e sou programador há 2 anos, não terminei o Ensino Fundamental ainda, aqui nesse perfil há informações públicas de aplicativos que eu fiz, principalmente no meu [**portfólio**](https://github.com/PvKa732/Portfolio), com todas as imagens e as informações dos aplicativos que eu fiz dês de Janeiro de 2026, por isso, depois de explorar o meu perfil, recomendo que tu veja todos os projetos que eu fiz. 
 
-Eu faço aplicativos no Flet, e quase sempre, estou construindo novos projetos para obter experiencias e registrar tudo no meu portifólio, eu faço os designs dos meus aplicativos usando Photoshop e Affinity, e por isso, eu já tenho experiencia com essas Ferramentas.
+Eu faço aplicativos no Flet, e quase sempre, estou construindo novos projetos para obter experiencias e registrar tudo no meu portifólio, eu faço os designs dos meus aplicativos usando Photoshop, e por isso, eu já tenho experiencia com essa Ferramenta.
 
 Estou quase sempre online, principalmente pelo Discord, tanto para networking tanto para estudar mais na programação, estou sempre buscando novas ideias para aplicativos e desenvolver, e também para aprender mais.
 # 💻 Stack Tecnológica
@@ -27,6 +27,7 @@ Estou quase sempre online, principalmente pelo Discord, tanto para networking ta
 ### 🔹 Ferramentas & Outros
 
 ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=flat-square\&logo=adobe%20photoshop\&logoColor=white)
+![Affinty](https://img.shields.io/badge/Affinity-orange?style=for-the-badge)
 
 # 📊 Estatísticas do GitHub
 
