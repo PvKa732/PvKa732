@@ -31,6 +31,14 @@ Estou quase sempre online, principalmente pelo Discord, tanto para networking ta
 # 📊 Estatísticas do GitHub
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=PvKa732&theme=ocean-gradient&hide_border=true&card_width=600)](https://git.io/streak-stats)
+
+# Dê uma olhada no projeto que estou desenvolvendo agora!
+<p align="center">
+  <img height="136" alt="Slimites" src="https://github.com/user-attachments/assets/07492c08-e953-4a1f-aa30-1b76fc35fcb6" />
+</p>
+
+[**Slimites**](https://github.com/PvKa732/SlimitesDemo) é um aplicativo de **educação** e **disciplina**, criado para de ser uma **ferramenta** para o usuário, ele disponibiliza **ferramentas nativos** específicos...
+
  <!-- ![Top Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=PvKa732\&theme=yeblu\&hide_border=true&layout=compact)
  <!--
 **PvKa732/PvKa732** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
